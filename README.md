@@ -7,6 +7,7 @@ DSA questions i have solved do far
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/Surajghante099/Code-and-Debug---DSA-/tree/main/0136-single-number/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Surajghante099/Code-and-Debug---DSA-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -16,4 +17,8 @@ DSA questions i have solved do far
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/Surajghante099/Code-and-Debug---DSA-/tree/main/1486-xor-operation-in-an-array/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Surajghante099/Code-and-Debug---DSA-/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
